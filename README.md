@@ -10,6 +10,18 @@ Pocket Log is a personal expense tracking system built using Apple Shortcuts and
 - Automatic date and time recording
 - Category-based expense tracking
 - Optional transaction notes
+- ## 📸 Application Screenshots
+
+<p align="center">
+  <img src="IMG_3171.png" width="230" />
+  <img src="IMG_3172.png" width="230" />
+</p>
+
+<p align="center">
+  <img src="IMG_3173.jpeg" width="230" />
+  <img src="IMG_3174.png" width="230" />
+</p>
+
 - Daily, weekly and monthly expense summaries
 - Monthly budget tracking
 - Remaining budget calculation
